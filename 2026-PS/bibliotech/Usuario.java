@@ -2,7 +2,7 @@
  * Disciplina: 2026-PS
  * Projeto   : bibliotech
  * Arquivo   : Usuario.java
- * Autor     : seu nome
+ * Autor     : bruno de paula carvalho
  * Descricao : a classe geral do diagrama. Leitor e Bibliotecario sao tipos de U
  */
 public class Usuario {
