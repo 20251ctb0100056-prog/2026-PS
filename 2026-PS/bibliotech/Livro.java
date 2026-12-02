@@ -2,7 +2,7 @@
  * Disciplina: 2026-PS
  * Projeto    : bibliotech
  * Arquivo    : Livro.java
- * Autor      : seu nome
+ * Autor      : bruno de paula
  * Descricao  : a caixa "Livro" do diagrama de classes, em Java (Aula 37)
  */
 
